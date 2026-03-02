@@ -1,0 +1,23 @@
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f1f5f9;
+  color: black;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero button {
+  padding: 10px 20px;
+  background-color: #1e293b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background-color: #334155;
+}
