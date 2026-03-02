@@ -21,3 +21,11 @@
 .nav-links li a:hover {
   color: #38bdf8;
 }
+button {
+  color:white;
+  background-color: blue;
+  width: 100px;
+  height: 40px;
+  border: 2px solid black;
+  border-radius: 3px;
+}

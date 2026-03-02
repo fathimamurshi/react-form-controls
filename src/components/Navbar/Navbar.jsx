@@ -12,6 +12,13 @@ const Navbar = () => {
       <li><a href="#">About</a></li>
       <li><a href="#">Contact</a></li>
     </ul>
+    <div className="auth-buttons">
+        <button className="login-btn">Login</button>
+        <button className="signup-btn">Signup</button>
+
+        {/* Show only when user logged in */}
+        <button className="logout-btn">Logout</button>
+      </div>
   </nav>
     </>
   )
